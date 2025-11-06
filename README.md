@@ -1,7 +1,7 @@
 ## Hi👋, I'm Subhash Gowda K
 
 # 💫 About Me:
-I am a Fresher, looking for a job in the field of AI & ML<br>I can work as an AI generalist (experienced with multiple AI tools)<br>
+I am a Fresher, looking for a job in the field of AI & ML
 
 
 ## 🌐 Socials:
